@@ -1,0 +1,8 @@
+192.168.1.10 - juan [01/Apr/2025:10:15:30 +0000] "GET /api/usuarios HTTP/1.1" 200 1534
+192.168.1.10 - juan [01/Apr/2025:10:15:31 +0000] "GET /api/usuarios/42 HTTP/1.1" 200 892
+10.0.0.5 - - [01/Apr/2025:10:15:32 +0000] "POST /api/auth/login HTTP/1.1" 401 68
+172.16.0.23 - maria [01/Apr/2025:10:15:33 +0000] "GET /assets/bundle.js HTTP/1.1" 304 -
+192.168.1.10 - juan [01/Apr/2025:10:15:34 +0000] "PUT /api/usuarios/42 HTTP/1.1" 200 1024
+172.16.0.23 - maria [01/Apr/2025:10:15:35 +0000] "GET /api/productos?categoria=electronica HTTP/1.1" 200 2341
+192.168.1.15 - - [01/Apr/2025:10:15:36 +0000] "DELETE /api/sesion HTTP/1.1" 204 -
+10.0.0.5 - admin [01/Apr/2025:10:15:37 +0000] "GET /api/reportes/mensual HTTP/1.1" 200 4096
